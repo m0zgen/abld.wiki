@@ -35,4 +35,8 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 5. Select from dropdown menu **Customised** in **Use secure DNS** section
 6. Set address `https://bld.sys-adm.in:8443/dns-query`
 ​
-
+### BLD on Edge
+1. Go to `edge://settings/privacy`
+2. Scroll down to the **Security** section
+3. Make sure the **Use secure DNS** option is enabled
+4. Select **Choose a service provider** > `https://bld.sys-adm.in:8443/dns-query`
