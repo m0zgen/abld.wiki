@@ -48,4 +48,12 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 3. Open **Private DNS** and select **Private DNS provider hostname **
 4. Add `bld.sys-adm.in`
 
-
+### BLD on iOS
+1. Download iOS profile from [lab.sys-adm.in](https://lab.sys-adm.in/confs/ios/Sys-Admin_BLD_KZ_DE2.mobileconfig)
+2. Tap to downloaded file. You will see message:
+**Profile Downloaded**
+Profiles the profile is Settings.app
+if you want to install it
+3. Open **Settings**
+4. On the top menu item, tap to **Profile Downloaded**
+5. Install profile
