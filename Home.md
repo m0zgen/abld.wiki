@@ -66,12 +66,25 @@ if you want to install it
 
 ### Windows 10
 
-1. Open Start menu, select gear icon
-2. On the Settings windows click to Network & Internet
-3. Click to Ethernet > Network
-4. Click to edit IP settings
+1. Open **Start** menu, select **gear** icon
+2. On the **Settings** windows click to **Network & Internet**
+3. Click to **Ethernet** > **Network**
+4. Click to edit **IP settings**
 5. Change DNS settings
 > * Preferred DNS `49.12.234.130`
 > * Alternate DNS `135.125.204.230`
+
+### macOS (optionally)
+1. Open System Preferences 
+2. Open Network
+3. Select you network > Advanced
+4. Open DNS tab
+5. Add servers:
+> * DNS `49.12.234.130`
+> * DNS `135.125.204.230`
+> * DNS `212.19.134.52`
+
+### Linux
+
 
 ## Routers
