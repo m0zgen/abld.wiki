@@ -6,7 +6,9 @@ BLD service is a public and secure prevention service.
 
 With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/2 protocols. DoH ensures that attackers can't forge or alter DNS traffic. DoH uses port 443, which is the standard HTTPS traffic port, to wrap the DNS query in an HTTPS request. DNS queries and responses are camouflaged within other HTTPS traffic, since it all comes and goes from the same port.
 
-## Configure
+# Configuring
+
+## Browsers
 
 ### BLD on Google Chrome 
 
@@ -41,6 +43,8 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 3. Make sure the **Use secure DNS** option is enabled
 4. Select **Choose a service provider** > `https://bld.sys-adm.in:8443/dns-query`
 
+## Mobile devices
+
 ### BLD on Android
 
 1. Open **Settings**
@@ -48,7 +52,7 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 3. Open **Private DNS** and select **Private DNS provider hostname **
 4. Add `bld.sys-adm.in`
 
-### BLD on iOS
+### BLD on iOS / MacOS
 1. Download iOS profile from [lab.sys-adm.in](https://lab.sys-adm.in/confs/ios/Sys-Admin_BLD_KZ_DE2.mobileconfig)
 2. Tap to downloaded file. You will see message:
 **Profile Downloaded**
@@ -57,3 +61,17 @@ if you want to install it
 3. Open **Settings**
 4. On the top menu item, tap to **Profile Downloaded**
 5. Install profile
+
+## OS
+
+### Windows 10
+
+1. Open Start menu, select gear icon
+2. On the Settings windows click to Network & Internet
+3. Click to Ethernet > Network
+4. Click to edit IP settings
+5. Change DNS settings
+  * Preferred DNS `49.12.234.130`
+  * Alternate DNS `135.125.204.230`
+
+## Routers
