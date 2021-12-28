@@ -8,6 +8,8 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 
 # Configuring
 
+You can choose any of the suggested methods.
+
 ## Browsers
 
 ### BLD on Google Chrome 
@@ -85,9 +87,24 @@ if you want to install it
 > * DNS `212.19.134.52`
 
 ### Linux
-Open Network settings
-Select your interface in the Network Manager window
-In the network interface window add DNS servers:
+1. Open Network settings
+2. Select your interface in the Network Manager window
+3. In the network interface window add DNS servers:
 `49.12.234.130 135.125.204.230 212.19.134.52`
 
 ## Routers
+
+You can use BLD as DNS server for DHCP clients. IP addresses list:
+```bash
+nslookup bld.sys-adm.in                                                                                     
+Server:		135.125.204.230
+Address:	135.125.204.230#53
+
+Non-authoritative answer:
+Name:	bld.sys-adm.in
+Address: 49.12.234.130
+Name:	bld.sys-adm.in
+Address: 135.125.204.230
+Name:	bld.sys-adm.in
+Address: 212.19.134.52
+```
