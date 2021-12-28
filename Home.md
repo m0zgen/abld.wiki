@@ -71,7 +71,7 @@ if you want to install it
 3. Click to Ethernet > Network
 4. Click to edit IP settings
 5. Change DNS settings
-  * Preferred DNS `49.12.234.130`
-  * Alternate DNS `135.125.204.230`
+> * Preferred DNS `49.12.234.130`
+> * Alternate DNS `135.125.204.230`
 
 ## Routers
