@@ -94,24 +94,17 @@ if you want to install it
 
 ## Routers
 
-You can use BLD as DNS server for DHCP clients. IP addresses list:
+You can use BLD as DNS server for DHCP clients or preferred DNS server in the router DNS settings. IP addresses list:
 ```bash
-nslookup bld.sys-adm.in                                                                                     
-Server:		135.125.204.230
-Address:	135.125.204.230#53
-
-Non-authoritative answer:
-Name:	bld.sys-adm.in
-Address: 49.12.234.130
-Name:	bld.sys-adm.in
-Address: 135.125.204.230
-Name:	bld.sys-adm.in
-Address: 212.19.134.52
+49.12.234.130
+135.125.204.230
+212.19.134.52
 ```
 
 If your router support DoH/DoT, you can use BLD addresses from list:
 * `https://bld.sys-adm.in:8443/dns-query`
 
-## Official instructions
+## Additional Instructions
 * How to [setup](https://help.keenetic.com/hc/ru/articles/360007687159-Прокси-серверы-DNS-over-TLS-и-DNS-over-HTTPS-для-шифрования-DNS-запросов) Keenetic
 * How [setup](https://jcutrer.com/howto/networking/mikrotik/mikrotik-dns-over-https) on Mikrotik
+* How to [Enable DNS over HTTPS](https://www.howtogeek.com/765940/how-to-enable-dns-over-https-on-windows-11/) on Windows 11
