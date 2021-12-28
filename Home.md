@@ -112,5 +112,6 @@ Address: 212.19.134.52
 If your router support DoH/DoT, you can use BLD addresses from list:
 * `https://bld.sys-adm.in:8443/dns-query`
 
+## Official instructions
 * How to [setup](https://help.keenetic.com/hc/ru/articles/360007687159-Прокси-серверы-DNS-over-TLS-и-DNS-over-HTTPS-для-шифрования-DNS-запросов) Keenetic
-* Hot [setup](https://jcutrer.com/howto/networking/mikrotik/mikrotik-dns-over-https) on Mikrotik
+* How [setup](https://jcutrer.com/howto/networking/mikrotik/mikrotik-dns-over-https) on Mikrotik
