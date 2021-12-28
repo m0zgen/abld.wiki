@@ -43,7 +43,9 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 
 ### BLD on Android
 
-1. Open Settings
-2. In the Search settings input enter `DNS`
-3. Open Private DNS and select Private DNS provider hostname 
+1. Open **Settings**
+2. In the **Search settings** enter `DNS`
+3. Open **Private DNS** and select **Private DNS provider hostname **
 4. Add `bld.sys-adm.in`
+
+
