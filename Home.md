@@ -85,6 +85,9 @@ if you want to install it
 > * DNS `212.19.134.52`
 
 ### Linux
-
+Open Network settings
+Select your interface in the Network Manager window
+In the network interface window add DNS servers:
+`49.12.234.130 135.125.204.230 212.19.134.52`
 
 ## Routers
