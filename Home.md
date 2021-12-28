@@ -6,7 +6,7 @@ BLD service is a public and secure prevention service.
 
 With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/2 protocols. DoH ensures that attackers can't forge or alter DNS traffic. DoH uses port 443, which is the standard HTTPS traffic port, to wrap the DNS query in an HTTPS request. DNS queries and responses are camouflaged within other HTTPS traffic, since it all comes and goes from the same port.
 
-## Configure Browsers on PC
+## Configure
 
 ### BLD on Google Chrome 
 
@@ -40,3 +40,10 @@ With DoH, DNS queries and responses are encrypted and sent via the HTTP or HTTP/
 2. Scroll down to the **Security** section
 3. Make sure the **Use secure DNS** option is enabled
 4. Select **Choose a service provider** > `https://bld.sys-adm.in:8443/dns-query`
+
+### BLD on Android
+
+1. Open Settings
+2. In the Search settings input enter `DNS`
+3. Open Private DNS and select Private DNS provider hostname 
+4. Add `bld.sys-adm.in`
