@@ -107,4 +107,7 @@ If your router support DoH/DoT, you can use BLD addresses from list:
 ## Additional Instructions
 * How to [setup](https://help.keenetic.com/hc/ru/articles/360007687159-Прокси-серверы-DNS-over-TLS-и-DNS-over-HTTPS-для-шифрования-DNS-запросов) Keenetic
 * How [setup](https://jcutrer.com/howto/networking/mikrotik/mikrotik-dns-over-https) on Mikrotik
+  * In this article on step 2 specified broken link, possible fix:
+  * `/tool fetch url=https://curl.se/ca/cacert.pem`
+  * `/certificate import file-name=cacert.pem passphrase="your password"`
 * How to [Enable DNS over HTTPS](https://www.howtogeek.com/765940/how-to-enable-dns-over-https-on-windows-11/) on Windows 11
