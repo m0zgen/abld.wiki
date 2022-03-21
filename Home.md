@@ -19,7 +19,7 @@ You can choose any of the suggested methods.
 3. Scroll down to **Privacy and security** > **Security**
 4. Scroll down and enable the **Use secure DNS** switch
 5. Select from dropdown menu **Customised** in **Use secure DNS** section
-6. Set address `https://bld.sys-adm.in:8443/dns-query`
+6. Set address `https://bld.sys-adm.in/dns-query`
 
 ### BLD on Mozilla Firefox
 
@@ -28,7 +28,7 @@ You can choose any of the suggested methods.
 3. In the **General** menu, scroll down to access **Network Settings**
 4. Click on the **Settings** button.
 5. Click **Enable DNS over HTTPS** and select **Custom** in dropdown menu
-6. Set address `https://bld.sys-adm.in:8443/dns-query`
+6. Set address `https://bld.sys-adm.in/dns-query`
 
 ### BLD on Brave
 
@@ -37,13 +37,13 @@ You can choose any of the suggested methods.
 3. On the left side of the menu, scroll down and click **Additional settings**
 4. Navigate to **Privacy and security** > **Security**
 5. Select from dropdown menu **Customised** in **Use secure DNS** section
-6. Set address `https://bld.sys-adm.in:8443/dns-query`
+6. Set address `https://bld.sys-adm.in/dns-query`
 ​
 ### BLD on Edge
 1. Go to `edge://settings/privacy`
 2. Scroll down to the **Security** section
 3. Make sure the **Use secure DNS** option is enabled
-4. Select **Choose a service provider** > `https://bld.sys-adm.in:8443/dns-query`
+4. Select **Choose a service provider** > `https://bld.sys-adm.in/dns-query`
 
 ## Mobile devices
 
