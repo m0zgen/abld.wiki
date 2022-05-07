@@ -102,7 +102,7 @@ You can use BLD as DNS server for DHCP clients or preferred DNS server in the ro
 ```
 
 If your router support DoH/DoT, you can use BLD addresses from list:
-* `https://bld.sys-adm.in:8443/dns-query`
+* `https://bld.sys-adm.in/dns-query`
 
 ## Additional Instructions
 * How to [setup](https://help.keenetic.com/hc/ru/articles/360007687159-Прокси-серверы-DNS-over-TLS-и-DNS-over-HTTPS-для-шифрования-DNS-запросов) Keenetic
