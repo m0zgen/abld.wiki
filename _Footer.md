@@ -1,1 +1,1 @@
-Free [Sys-Admin BLD](https://lab.sys-adm.in) Service (c) 2021
+[OpenBLD DNS](https://lab.sys-adm.in) Service (c) 2021-2023
