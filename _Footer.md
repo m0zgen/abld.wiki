@@ -1,1 +1,0 @@
-[OpenBLD DNS](https://lab.sys-adm.in) Service (c) 2021-2023
