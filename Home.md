@@ -1,1 +1,0 @@
-How to get started see on https://openbld.net/docs/category/get-started/
